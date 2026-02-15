@@ -1,2 +1,4 @@
-bottle
-pylint
+streamlit
+pandas
+openpyxl
+xlsxwriter

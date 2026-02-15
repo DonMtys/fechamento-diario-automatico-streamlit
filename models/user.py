@@ -2,12 +2,13 @@ import json
 import os
 from dataclasses import dataclass, asdict
 from typing import List
+from .base_entity import BaseEntity, BaseModel
 
 DATA_DIR = os.path.join(os.path.dirname(__file__), '..', 'data')
 
-class User:
+class User(BaseEntity):
     def __init__(self, id, name, email, birthdate):
-        self.id = id
+        super().__init__(id)  # Chama o construtor da classe pai
         self.name = name
         self.email = email
         self.birthdate = birthdate
@@ -19,6 +20,7 @@ class User:
 
 
     def to_dict(self):
+        """Convert user to dictionary. Can be overridden by subclasses."""
         return {
             'id': self.id,
             'name': self.name,
@@ -29,6 +31,7 @@ class User:
 
     @classmethod
     def from_dict(cls, data):
+        """Create instance from dictionary. Automatically handles subclasses."""
         return cls(
             id=data['id'],
             name=data['name'],

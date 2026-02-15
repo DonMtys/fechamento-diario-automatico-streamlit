@@ -5,3 +5,9 @@ __pycache__/
 *.db
 .env
 .git/
+
+# Arquivos de dados locais/sensiveis (nao versionar)
+Relatorio_Final_Contador.xlsx
+arquivosTeste.csv
+destinatarios_por_campanha_*.csv
+relação de Entregas.csv
