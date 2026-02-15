@@ -61,3 +61,24 @@ streamlit run app.py
 - `pandas`
 - `openpyxl`
 - `xlsxwriter`
+
+## Deploy na Nuvem (Streamlit Community Cloud)
+
+Repositorio publicado para deploy:
+
+- `https://github.com/DonMtys/fechamento-diario-automatico-streamlit`
+
+Passos:
+
+1. Acesse `https://share.streamlit.io/`
+2. Clique em **Create app**
+3. Selecione:
+   - Repository: `DonMtys/fechamento-diario-automatico-streamlit`
+   - Branch: `main`
+   - Main file path: `app.py`
+4. Clique em **Deploy**
+5. Compartilhe o link final `*.streamlit.app`
+
+Observacao de seguranca:
+
+- O projeto esta configurado para nao versionar arquivos de dados locais (`.csv` e `.xlsx`) no Git.
